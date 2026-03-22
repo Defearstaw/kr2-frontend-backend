@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>KR2 Store - Admin Mode</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="auth-block" class="card-container">
+        <div class="auth-card">
+            <h2 id="auth-title">Вход</h2>
+            <div id="reg-fields" class="hidden">
+                <input id="fname" placeholder="Имя">
+                <input id="lname" placeholder="Фамилия">
+                <select id="role">
+                    <option value="user">Пользователь</option>
+                    <option value="admin">Администратор</option>
+                </select>
+            </div>
+            <input id="email" placeholder="Email">
+            <input id="pass" type="password" placeholder="Пароль">
+            <button id="auth-btn">Войти</button>
+            <p id="toggle-auth" style="cursor:pointer; color:blue; text-decoration:underline;">Регистрация</p>
+        </div>
+    </div>
+
+    <div id="app-block" class="hidden">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom: 20px;">
+            <h2>Магазин (Вы: <span id="user-info"></span>)</h2>
+            <button id="logoutBtn" style="width:100px; background:gray;">Выйти</button>
+        </div>
+
+        <div id="admin-panel" class="admin-panel hidden">
+            <h4>Добавить новый товар</h4>
+            <div class="admin-form">
+                <input id="p-name" placeholder="Название">
+                <input id="p-price" type="number" placeholder="Цена">
+                <input id="p-desc" placeholder="Описание">
+                <button id="add-prod-btn" style="background:#28a745;">Добавить</button>
+            </div>
+        </div>
+
+        <div id="products-grid" class="product-grid"></div>
+    </div>
+
+    <script type="module" src="../app.js"></script>
+</body>
+</html>
